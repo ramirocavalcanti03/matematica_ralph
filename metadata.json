@@ -1,0 +1,8 @@
+{
+  "name": "Remix Para Corrida Doce com Matematica ano Remix fases diferentes repeticoes Remix Missão Conserta-Prédio: O Algoritmo do Félix! - Com Ralph",
+  "description": "Jogo educativo retrô de fliperama para crianças de 6 - 9 anos aprenderem lógica de algoritmos consertando janelas com o Félix.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
